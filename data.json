@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026/11/21 19:55",
-  "latest_date": "2026/11/20",
-  "total_headcount": 690,
+  "updated_at": "2026/11/29 10:40",
+  "latest_date": "2026/11/27",
+  "total_headcount": 683,
   "prev_headcount": 691,
   "region_totals": {
-    "日本": 45,
+    "日本": 44,
     "歐洲": 28,
     "美國": 42,
     "中國": 92,
-    "越南": 175,
+    "越南": 169,
     "新加坡": 3,
     "台灣": 305
   }
