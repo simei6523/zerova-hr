@@ -183,30 +183,6 @@
       "wait": 0,
       "quit": 0,
       "remain": 1
-    },
-    {
-      "name": "上週 W47(11/20) 合計",
-      "req": 83,
-      "cv": 5389,
-      "pass_": 1716,
-      "int_": 294,
-      "hire": 74,
-      "rep": 42,
-      "wait": 6,
-      "quit": 26,
-      "remain": 35
-    },
-    {
-      "name": "與上週差異",
-      "req": 4,
-      "cv": 92,
-      "pass_": 21,
-      "int_": 6,
-      "hire": 1,
-      "rep": 0,
-      "wait": 1,
-      "quit": 0,
-      "remain": 3
     }
   ]
 }
