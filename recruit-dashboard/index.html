@@ -351,7 +351,9 @@ const fallbackTotal = { name:'合計', req:66, cv:3511, pass:1143, int:129, hire
 fetch('https://simei6523.github.io/zerova-hr/recruit.json?t=' + Date.now())
   .then(r => r.json())
   .then(json => {
-    const depts = json.depts.map(d => ({
+    // 排除 Excel 表尾的「上週合計／與上週差異／合計」等彙總列，避免重複加總
+    const isSummaryRow = n => /^(上週|與上週|合計|總計)/.test(String(n||'').trim());
+    const depts = json.depts.filter(d => !isSummaryRow(d.name)).map(d => ({
       name:d.name, req:d.req, cv:d.cv, pass:d.pass_, int:d.int_,
       hire:d.hire, rep:d.rep, wait:d.wait, quit:d.quit, remain:d.remain,
     }));
