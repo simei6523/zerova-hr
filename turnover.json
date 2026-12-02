@@ -1,6 +1,6 @@
 {
   "updated_at": "2026/12/02",
-  "latest_month": "Sep",
+  "latest_month": "Oct",
   "months": [
     "Jan",
     "Feb",
@@ -10,20 +10,21 @@
     "Jun",
     "Jul",
     "Aug",
-    "Sep"
+    "Sep",
+    "Oct"
   ],
-  "global_latest": 673,
-  "global_left": 250,
-  "global_new_in": 112,
-  "global_turnover_rate": 30.2,
+  "global_latest": 690,
+  "global_left": 263,
+  "global_new_in": 122,
+  "global_turnover_rate": 31.8,
   "sites": [
     {
       "name": "台灣(不含台幹)",
       "base": 325,
-      "latest": 308,
-      "new_in": 53,
-      "left": 74,
-      "turnover_rate": 22.8,
+      "latest": 307,
+      "new_in": 61,
+      "left": 83,
+      "turnover_rate": 25.5,
       "monthly_hc": [
         327,
         318,
@@ -33,7 +34,8 @@
         310,
         307,
         307,
-        308
+        308,
+        307
       ],
       "monthly_new": [
         2,
@@ -44,7 +46,8 @@
         12,
         5,
         6,
-        4
+        4,
+        8
       ],
       "monthly_left": [
         3,
@@ -55,16 +58,17 @@
         7,
         8,
         6,
-        3
+        3,
+        9
       ]
     },
     {
       "name": "日本(ZJS)",
       "base": 41,
-      "latest": 46,
-      "new_in": 13,
-      "left": 7,
-      "turnover_rate": 17.1,
+      "latest": 43,
+      "new_in": 14,
+      "left": 9,
+      "turnover_rate": 22.0,
       "monthly_hc": [
         40,
         41,
@@ -74,7 +78,8 @@
         41,
         42,
         42,
-        46
+        46,
+        43
       ],
       "monthly_new": [
         0,
@@ -85,7 +90,8 @@
         0,
         2,
         1,
-        4
+        4,
+        1
       ],
       "monthly_left": [
         0,
@@ -96,7 +102,8 @@
         1,
         1,
         1,
-        0
+        0,
+        2
       ]
     },
     {
@@ -115,6 +122,7 @@
         28,
         26,
         27,
+        28,
         28
       ],
       "monthly_new": [
@@ -126,7 +134,8 @@
         0,
         0,
         1,
-        1
+        1,
+        0
       ],
       "monthly_left": [
         0,
@@ -137,16 +146,17 @@
         1,
         2,
         0,
+        0,
         0
       ]
     },
     {
       "name": "美國(ZAS)",
       "base": 42,
-      "latest": 42,
+      "latest": 41,
       "new_in": 5,
-      "left": 4,
-      "turnover_rate": 9.5,
+      "left": 5,
+      "turnover_rate": 11.9,
       "monthly_hc": [
         41,
         42,
@@ -156,7 +166,8 @@
         41,
         42,
         41,
-        42
+        42,
+        41
       ],
       "monthly_new": [
         0,
@@ -167,7 +178,8 @@
         1,
         1,
         1,
-        1
+        1,
+        0
       ],
       "monthly_left": [
         1,
@@ -178,16 +190,17 @@
         0,
         0,
         2,
-        0
+        0,
+        1
       ]
     },
     {
       "name": "中國(ZCM)",
       "base": 222,
-      "latest": 98,
-      "new_in": 32,
-      "left": 160,
-      "turnover_rate": 72.1,
+      "latest": 99,
+      "new_in": 33,
+      "left": 161,
+      "turnover_rate": 72.5,
       "monthly_hc": [
         119,
         113,
@@ -197,7 +210,8 @@
         96,
         96,
         101,
-        98
+        98,
+        99
       ],
       "monthly_new": [
         0,
@@ -208,7 +222,8 @@
         0,
         12,
         20,
-        0
+        0,
+        1
       ],
       "monthly_left": [
         94,
@@ -219,7 +234,8 @@
         3,
         12,
         15,
-        4
+        4,
+        1
       ]
     },
     {
@@ -230,6 +246,7 @@
       "left": 1,
       "turnover_rate": 14.3,
       "monthly_hc": [
+        6,
         6,
         6,
         6,
@@ -249,10 +266,12 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "monthly_left": [
         1,
+        0,
         0,
         0,
         0,
@@ -266,7 +285,7 @@
     {
       "name": "越南",
       "base": 163,
-      "latest": 142,
+      "latest": 163,
       "new_in": 1,
       "left": 0,
       "turnover_rate": 0.0,
@@ -279,7 +298,8 @@
         148,
         149,
         135,
-        142
+        142,
+        163
       ],
       "monthly_new": [
         0,
@@ -290,9 +310,11 @@
         0,
         1,
         0,
+        0,
         0
       ],
       "monthly_left": [
+        0,
         0,
         0,
         0,
@@ -320,6 +342,7 @@
         3,
         3,
         3,
+        3,
         3
       ],
       "monthly_new": [
@@ -331,9 +354,11 @@
         0,
         0,
         0,
+        0,
         0
       ],
       "monthly_left": [
+        0,
         0,
         0,
         0,
@@ -348,10 +373,10 @@
     {
       "name": "全球總人數",
       "base": 827,
-      "latest": 673,
-      "new_in": 112,
-      "left": 250,
-      "turnover_rate": 30.2,
+      "latest": 690,
+      "new_in": 122,
+      "left": 263,
+      "turnover_rate": 31.8,
       "monthly_hc": [
         733,
         729,
@@ -361,7 +386,8 @@
         673,
         671,
         662,
-        673
+        673,
+        690
       ],
       "monthly_new": [
         2,
@@ -372,6 +398,7 @@
         13,
         21,
         29,
+        10,
         10
       ],
       "monthly_left": [
@@ -383,7 +410,8 @@
         12,
         23,
         24,
-        7
+        7,
+        13
       ]
     }
   ]
