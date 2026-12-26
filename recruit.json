@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026/12/21",
+  "updated_at": "2026/12/26",
   "total_req": 95,
-  "total_remain": 43,
-  "overall_rate": 54.74,
+  "total_remain": 41,
+  "overall_rate": 56.84,
   "depts": [
     {
       "name": "稽核部",
       "req": 1,
-      "cv": 83,
-      "pass_": 17,
+      "cv": 87,
+      "pass_": 19,
       "int_": 8,
       "hire": 1,
       "rep": 0,
@@ -31,7 +31,7 @@
     {
       "name": "全球事業單位",
       "req": 3,
-      "cv": 210,
+      "cv": 214,
       "pass_": 29,
       "int_": 16,
       "hire": 2,
@@ -55,14 +55,14 @@
     {
       "name": "全球產品管理單位",
       "req": 5,
-      "cv": 293,
-      "pass_": 57,
-      "int_": 35,
-      "hire": 4,
+      "cv": 301,
+      "pass_": 59,
+      "int_": 38,
+      "hire": 5,
       "rep": 3,
-      "wait": 0,
+      "wait": 1,
       "quit": 1,
-      "remain": 2
+      "remain": 1
     },
     {
       "name": "全球新產品導入單位",
@@ -79,7 +79,7 @@
     {
       "name": "全球品管單位",
       "req": 8,
-      "cv": 453,
+      "cv": 455,
       "pass_": 48,
       "int_": 23,
       "hire": 3,
@@ -92,7 +92,7 @@
       "name": "全球技術服務單位",
       "req": 6,
       "cv": 202,
-      "pass_": 45,
+      "pass_": 46,
       "int_": 10,
       "hire": 6,
       "rep": 3,
@@ -127,8 +127,8 @@
     {
       "name": "全球供應鏈單位",
       "req": 2,
-      "cv": 532,
-      "pass_": 93,
+      "cv": 543,
+      "pass_": 94,
       "int_": 23,
       "hire": 0,
       "rep": 0,
@@ -151,9 +151,9 @@
     {
       "name": "全球研發單位",
       "req": 37,
-      "cv": 903,
-      "pass_": 165,
-      "int_": 82,
+      "cv": 931,
+      "pass_": 170,
+      "int_": 84,
       "hire": 32,
       "rep": 19,
       "wait": 1,
@@ -163,14 +163,14 @@
     {
       "name": "全球產品技術支援單位",
       "req": 8,
-      "cv": 232,
+      "cv": 234,
       "pass_": 112,
       "int_": 23,
-      "hire": 7,
+      "hire": 9,
       "rep": 3,
-      "wait": 2,
-      "quit": 2,
-      "remain": 3
+      "wait": 3,
+      "quit": 3,
+      "remain": 2
     },
     {
       "name": "全球財會單位",
